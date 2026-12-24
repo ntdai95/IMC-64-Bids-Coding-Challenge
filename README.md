@@ -2,7 +2,7 @@
 
 My Java solutions to the first round of IMC's 64 Bids coding challenge in 2021. I reached the final round and placed in the top 250 of 1,500 participants.
 
-Each problem lives in `round1/<Problem>/src/<Problem>.java` as a single class with the method the challenge called. The IntelliJ project files are kept beside each one.
+Each problem lives in `round1/<Problem>/src/<Problem>.java` as a single class with the method the challenge called.
 
 ## FastRead
 
@@ -31,10 +31,6 @@ For calls of 100 x 1, 105 x 2 and 110 x 1 against puts of 120 x 2 and 115 x 2, i
 ## TimeValue
 
 Converts a time to expiry given in days, hours and minutes into years, using a 365 day year, and rejects values out of range. 36 days and 12 hours gives 0.1.
-
-## PointGroups
-
-Returns a fixed sequence, 1 up to 500 and back down to 1, repeated twice. It does not read its two input lists.
 
 ## Running a solution
 
