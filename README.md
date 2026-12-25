@@ -31,14 +31,3 @@ For calls of 100 x 1, 105 x 2 and 110 x 1 against puts of 120 x 2 and 115 x 2, i
 ## TimeValue
 
 Converts a time to expiry given in days, hours and minutes into years, using a 365 day year, and rejects values out of range. 36 days and 12 hours gives 0.1.
-
-## Running a solution
-
-None of the classes has a `main` method, since the challenge called each method directly. The quickest way to try one is `jshell`, which ships with JDK 9 and later:
-
-```
-cd round1/TimeValue/src
-jshell TimeValue.java
-jshell> new TimeValue().calculateTime(36, 12, 0)
-$2 ==> 0.1
-```
